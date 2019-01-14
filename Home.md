@@ -32,6 +32,8 @@ Patient metadata in *JSON* format is also parsed here, and merged with the outpu
 
 **Rendering report via docxtemplater tool.** The JSON output of the R script is rendered into a word template.
 
+![Clinical Reporting Pipeline Workflow](https://github.com/PersonalizedOncology/ClinicalReportingPipeline/blob/master/doc/PipelineWorkflow.jpeg)
+
 ## Implementation
 ### Running the pipeline with Docker
 System requirements: Docker Engine release 1.13.0+, Compose release 1.10.0+
