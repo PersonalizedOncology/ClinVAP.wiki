@@ -20,7 +20,7 @@ Information on drugs is collected from DrugBank 5.0.7, Therapeutic Target Databa
 ![Clinical Reporting Pipeline Workflow](https://github.com/PersonalizedOncology/ClinicalReportingPipeline/blob/master/doc/PipelineWorkflow.jpeg)
 
 **R Based Reporting Application.** The output of the variant effect prediction is channeled into R based reporting application to further process the data and extract the necessary information to create the report. The variant effects predicted as "low" or "moderate" are filtered along with the predictions of SIFT and PolyPhen as "tolerated" or "low confidence tolerated" and "benign". For the remaining genes, the database is queried to identify driver genes. Cancer drugs targeting the affected genes are also identified using the database. Clinical evidence summaries from the CIViC database are also incorporated to identify the therapeutics that have evidence of directly targeting the observed variants. The results are outputted as *JSON* file. 
-Patient metadata in *JSON* format is also parsed here, and merged with the output file. Please note that, for the application to identify the metadata, it has to have the same name as the input *VCF* file with *JSON* extension and be structured as follows:
+Patient metadata in *JSON* format is also parsed here, and merged with the output file. Please note that, for the application to identify the metadata, it has to have the same name as the input *VCF* file with *_metadata.JSON* extension and be structured as follows:
 
 {  
 "patient\_firstname":"<NAME>",  
