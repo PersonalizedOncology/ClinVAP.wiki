@@ -1,11 +1,10 @@
 ## Introduction
-The clinical reporting pipeline extracts information from simple somatic mutations (SNVs) of a patient given in VCF files and creates structured clinical reports by annotating, prioritizing and filtering the genomic variants. The report is designed to provide decision making assistance for Molecular Tumor Boards (MTB) by equipping them with the molecular mechanisms initiating carcinogenesis and actionable genes.
-
+The Clinical Variant Annotation Pipeline (ClinVAP) extracts information from simple somatic mutations (SNVs) of a patient given in VCF files and creates structured clinical reports by annotating, prioritizing and filtering the genomic variants. The report is designed to provide assistance for Molecular Tumor Boards (MTB) in making therapeutic decisions by equipping them with the molecular mechanisms initiating carcinogenesis and actionable genes. 
 **Disclaimer**
-The report created by clinical reporting application is intended as a hypothesis generating framework and is thus intended for research use only and not for diagnostic or clinical purposes. Information provided in the report does not replace a physician's medical judgment and usage is entirely at your own risk. The providers of this resource shall in no event be liable for any direct, indirect, incidental, consequential, or exemplary damages.
+The report created by ClinVAP is intended as a hypothesis generating framework and thus for research use only, and not for diagnostic or clinical purposes. Information provided in the report does not replace a physician's medical judgment and usage is entirely at your own risk. The providers of this resource shall in no event be liable for any direct, indirect, incidental, consequential, or exemplary damages.
 
 ## Pipeline Components
-The pipeline consists of two major components which are the database instance, and the reporting application. The database is queried by the reporting application to annotate the genes as drivers and to reveal the cancer drugs targeting the mutated genes. The reporting application uses Ensembl Variant Effect Prediction (VEP) to predict the variant effects, R based processing script to process, filter and prioritise the variants, and docxtemplater mail merging tool to render the results into the report template. 
+Pipeline consists of two major components which are the database instance, and the reporting application. The database is queried by the reporting application to annotate the genes as drivers and to reveal the cancer drugs targeting the mutated genes. Reporting application uses Ensembl Variant Effect Prediction (VEP) to predict the variant effects, R based processing script to process, filter and prioritize the variants, and docxtemplater mail merging tool to render the results into the report template. 
 
 ### Database
 The genes are annotated with their action type i.e. Tumor suppressor gene (TSG), or Oncogene if they are identified as driver. They are further annotated with the information of their targeting drugs. Those information is incorporated into a MongoDB database and queried by the reporting application for every somatic variant from the patient.
@@ -87,4 +86,3 @@ If you would like to contribute, you may
 2. fork the repository, make changes and submit a pull request for us to review the changes and merge your contribution. 
 
 Please contact us on sueruen@informatik.uni-tuebingen.de for further information/help. 
-
