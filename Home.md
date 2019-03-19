@@ -66,9 +66,9 @@ Resulting files should be in the host volume, *./ReportingApplication/inout* und
 **Implementation With Docker Toolbox For Windows Users**. 
 Implementation only differs by the third command. Rest of the specifications are same. 
 
-```1. git clone https://github.com/PersonalizedOncology/ClinVAP.git```
-```2. cd ClinVAP/``` 
-```3. docker-compose run --service-ports ClinicalReportR -t //inout -p jwp```  
+```1. git clone https://github.com/PersonalizedOncology/ClinVAP.git```    
+```2. cd ClinVAP/```      
+```3. docker-compose run --service-ports ClinicalReportR -t //inout -p jwp```        
 
 
  
