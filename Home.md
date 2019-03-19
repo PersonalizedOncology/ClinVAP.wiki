@@ -50,9 +50,9 @@ All images are publicly available on Docker Hub at [https://hub.docker.com/u/per
 
 **Implementation For Mac and Ubuntu Users** 
 
-```1. git clone https://github.com/PersonalizedOncology/ClinVAP.git```
-```2. cd ClinVAP/``` 
-```3. docker-compose run --service-ports ClinicalReportR -t /inout -p jwp```  
+```1. git clone https://github.com/PersonalizedOncology/ClinVAP.git```   
+```2. cd ClinVAP/```    
+```3. docker-compose run --service-ports ClinicalReportR -t /inout -p jwp```        
 
 * `-t`: Directory hosting input files. It is handled by docker-compose file. Do not change this parameter. 
 * `-p`: Output format to save the results. Select the corresponding argument here to get the report in specific format(s).
