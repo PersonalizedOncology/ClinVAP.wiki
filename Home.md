@@ -25,7 +25,7 @@ Patient metadata in *JSON* format is also parsed here, and merged with the outpu
 {  
 "patient\_firstname":"<NAME>",  
 "patient\_lastname":"<SURNAME>",  
-"patien\t_dateofbirth":"<DATE>",  
+"patient\_dateofbirth":"<DATE>",  
 "patient\_diagnosis_short":"<DIAGNOSIS>",  
 "mutation\_load":"<LOAD>"  
 }  
