@@ -42,7 +42,7 @@ Patient metadata in *JSON* format is also parsed here, and merged with the outpu
 
 **Availability** 
  
-All images are publicly available on Docker Hub at [https://hub.docker.com/u/personalizedoncology/dashboard/](https://hub.docker.com/u/personalizedoncology/dashboard/). The application orchestrates four images via docker-compose which are:  
+All images are publicly available on Docker Hub at [ https://hub.docker.com/u/personalizedoncology]( https://hub.docker.com/u/personalizedoncology). The application orchestrates four images via docker-compose which are:  
 
 * Data deployment image, *clinvap\_file\_deploy*: Transfer the files that are necessary to run Ensembl VEP offline
 * Database images, *clinvap\_reporting\_db* and *clinvap\_reporting\_db\_api*: Starts the MongoDB database and Rest API service to conduct driver gene and mechanistic drug target annotation
