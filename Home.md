@@ -51,9 +51,9 @@ All images are publicly available on Docker Hub at [ https://hub.docker.com/u/pe
 
 **Implementation For Mac and Ubuntu Users** 
 
-```1. git clone https://github.com/PersonalizedOncology/ClinVAP.git```   
-```2. cd ClinVAP/```   
-```3. export ASSEMBLY=<Your Assembly Here>``` 
+```1. git clone https://github.com/PersonalizedOncology/ClinVAP.git```         
+```2. cd ClinVAP/```          
+```3. export ASSEMBLY=<Your Assembly Here>```              
 ```4. docker-compose run -e ASSEMBLY --service-ports ClinicalReportR -t /inout -p jwp -a <Your Assembly Here>```        
 
 * `-a`: The genome assembly that was used in variant calling calling step to generate your VCF files.
@@ -71,9 +71,9 @@ Resulting files should be in the host volume, *./ReportingApplication/inout* und
 **Implementation With Docker Toolbox For Windows Users**. 
 Implementation only differs by the third command. Rest of the specifications are same. 
 
-```1. git clone https://github.com/PersonalizedOncology/ClinVAP.git```    
-```2. cd ClinVAP/``` 
-```3. export ASSEMBLY=<Your Assembly Here>```    
+```1. git clone https://github.com/PersonalizedOncology/ClinVAP.git```          
+```2. cd ClinVAP/```            
+```3. export ASSEMBLY=<Your Assembly Here>```                   
 ```4. docker-compose run -e ASSEMBLY --service-ports ClinicalReportR -t //inout -p jwp -a <Your Assembly Here>```        
 
 
