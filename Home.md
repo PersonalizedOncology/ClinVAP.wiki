@@ -20,14 +20,14 @@ Information on drugs is collected from DrugBank 5.0.7, Therapeutic Target Databa
 ![Clinical Reporting Pipeline Workflow](https://github.com/PersonalizedOncology/ClinicalReportingPipeline/blob/master/doc/PipelineWorkflow.jpeg)
 
 **R Based Reporting Application.** The output of the variant effect prediction is channeled into R based reporting application to further process the data and extract the necessary information to create the report. The variant effects predicted as "low" or "moderate" are filtered along with the predictions of SIFT and PolyPhen as "tolerated" or "low confidence tolerated" and "benign".  For the remaining variants, the database is queried to identify driver genes and approved cancer drugs targeting the affected genes. Approved cancer drugs targeting the affected genes are also identified using the database. As an indication of the significance of the results, we calculated confidence score for both driver genes and the drug-gene pairs. The confidence score for driver genes shows the number of the background resources that listed the queried gene as a driver. The confidence score for the drug-gene pairs represents the number of references that contains the information on the association. Clinical evidence summaries from the CIViC database are also incorporated to find therapeutics that have evidence of targeting the genes and the observed variants. The results are outputted as *JSON* file. 
-Patient metadata in *JSON* format is also parsed here, and merged with the output file. Please note that, for the application to identify the metadata, it has to have the same name as the input *VCF* file with *_metadata.JSON* extension and be structured as follows:
+Patient metadata in *JSON* format is also parsed here, and merged with the output file. Please note that, for the application to identify the metadata, it has to have the same name as the input *VCF* file with *\_metadata.JSON* extension and be structured as follows:
 
 {  
-"patient\_firstname":"<NAME>",  
-"patient\_lastname":"<SURNAME>",  
-"patient\_dateofbirth":"<DATE>",  
-"patient\_diagnosis_short":"<DIAGNOSIS>",  
-"mutation\_load":"<LOAD>"  
+"patient\_firstname":"\<NAME>",  
+"patient\_lastname":"\<SURNAME>",  
+"patient\_dateofbirth":"\<DATE>",  
+"patient\_diagnosis_short":"\<DIAGNOSIS>",  
+"mutation\_load":"\<LOAD>"  
 }  
 If the diagnosis is provided within the metadata file, the pipeline returns gene-drug associations that is specific to the cancer type. Please use the disease dictionary file to find the correct disease ontology for the ClinVAP pipeline (<https://github.com/PersonalizedOncology/ClinVAP/blob/master/disease_names_dictionary.txt>)
 
@@ -57,13 +57,13 @@ All images are publicly available on Docker Hub at [ https://hub.docker.com/u/pe
 ```4. docker-compose run -e ASSEMBLY --service-ports ClinicalReportR -t /inout -p jwp -a <Your Assembly Here>```        
 
 * `-a`: The genome assembly that was used in variant calling calling step to generate your VCF files.
- * `GRCh37` or
- * `GRCh38`
+	* `GRCh37` or
+	* `GRCh38`
 * `-t`: Directory hosting input files. It is handled by docker-compose file. Do not change this parameter. 
 * `-p`: Output format to save the results. Select the corresponding argument here to get the report in specific format(s).
- * `j` to save report in JSON format  
- * `w` to save report in DOCX format  
- * `p` to save report in PDF format  
+	* `j` to save report in JSON format  
+	* `w` to save report in DOCX format  
+	* `p` to save report in PDF format  
 
 
 Resulting files should be in the host volume, *./ReportingApplication/inout* under the *ClinVAP* directory. Please note that volumes are handled by docker compose file.
