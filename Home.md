@@ -29,7 +29,7 @@ Patient metadata in *JSON* format is also parsed here, and merged with the outpu
 "patient\_diagnosis_short":"\<DIAGNOSIS>",  
 "mutation\_load":"\<LOAD>"  
 }  
-If the diagnosis is provided within the metadata file, the pipeline returns gene-drug associations that is specific to the cancer type. Please use the disease dictionary file to find the correct disease ontology for the ClinVAP pipeline (<https://github.com/PersonalizedOncology/ClinVAP/blob/master/disease_names_dictionary.txt>)
+If the diagnosis is provided within the metadata file, the pipeline returns gene-drug associations that is specific to the cancer type. Please use the disease dictionary file to find the correct disease ontology for the ClinVAP pipeline (<https://github.com/PersonalizedOncology/ClinVAP/blob/master/doc/disease_names_dictionary.txt>)
 
 **Rendering report via docxtemplater tool.** The JSON output of the R script is rendered into a word template.
 
